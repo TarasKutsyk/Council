@@ -12,4 +12,10 @@ Give your agent this folder and say: "Read `council_spec.html` in full, includin
 
 The agent needs three abilities: start fresh agents from a prompt, read and write files in one folder, and search the web.
 
+## Before the first council: ask for good texts
+
+Agent: before the brief is approved, ask the owner for their own examples of canonically good texts: two or three pages, posts or decks they consider a model of clear writing. Save them in `style/writing_examples/`. The writer agent and the cold readers use them, together with `style/style.md`, as the standard for the council's final pages.
+
+That folder is empty in this repo on purpose: the examples are personal, and each owner brings their own.
+
 Version 1.0, frozen 2026-11-30.
