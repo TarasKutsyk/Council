@@ -4,6 +4,7 @@ A workflow that
 - makes a group of LLM agents work on one hard goal, and
 - deliver a page with their findings that's actually pleasant to read
 
+## Contents
 - `council_spec.html`: the spec, in English. Open it in a browser.
 - `council_spec_ua.html`: the same spec in Ukrainian.
 - `style/style.md`: my style rules that remove (most of) LLM slop from their writing. The writer agents read it in full.
